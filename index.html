@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURELIA ATELIER — Luxury Architectural Visualization & Spatial Design Studio">
+  <title>AURELIA ATELIER — Luxury Architectural Visualization & Spatial Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <nav class="nav glassmorphic" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="AURELIA ATELIER Home">
+        <span class="logo-mark" aria-hidden="true">⬡</span>
+        <span class="logo-text">AURELIA ATELIER</span>
+      </a>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a href="#work" class="nav-link" role="menuitem">Selected Work</a></li>
+        <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Consultation</a></li>
+      </ul>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="nav-menu" id="nav-menu" role="menu" hidden>
+      <a href="#work" class="nav-link" role="menuitem">Selected Work</a>
+      <a href="#services" class="nav-link" role="menuitem">Services</a>
+      <a href="#contact" class="nav-link" role="menuitem">Consultation</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div id="scene" class="scene" role="img" aria-label="Interactive 3D architectural pavilion — brutalist concrete and brass structure with dynamic lighting"></div>
+      
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow" aria-hidden="true">Architectural Visualization & Spatial Design</p>
+          <h1 id="hero-title" class="hero-title">We craft <span class="highlight">spatial narratives</span> through light, material, and form.</h1>
+          <p class="hero-description">AURELIA ATELIER transforms architectural vision into immersive visual experiences. From conceptual visualization to spatial design strategy, we illuminate the unseen potential of every project.</p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary" data-sound="click">Explore Selected Work</a>
+            <a href="#contact" class="btn btn-secondary" data-sound="click">Book Consultation</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lighting-controls glassmorphic" role="group" aria-label="Lighting presets">
+        <span class="controls-label" aria-hidden="true">Lighting</span>
+        <button class="light-btn active" data-light="golden" aria-pressed="true" data-sound="hover">Golden Hour</button>
+        <button class="light-btn" data-light="twilight" aria-pressed="false" data-sound="hover">Twilight</button>
+        <button class="light-btn" data-light="studio" aria-pressed="false" data-sound="hover">Studio Daylight</button>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-text">Scroll</span>
+        <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" aria-hidden="true">Selected Work</p>
+          <h2 id="work-title" class="section-title">Projects that define <span class="highlight">spatial excellence</span></h2>
+          <p class="section-description">A curated collection of architectural visualizations and spatial design interventions. Each project represents a dialogue between material honesty and luminous atmosphere.</p>
+        </header>
+
+        <div class="projects-grid" role="list" aria-label="Project showcase">
+          <article class="project-card glassmorphic" role="listitem" data-project="valletta" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Cultural Pavilion</span>
+                <h3 class="project-name">Valletta Maritime Pavilion</h3>
+                <p class="project-location">Valletta, Malta</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">A brutalist limestone pavilion floating above the Grand Harbour, where Mediterranean light sculpts raw concrete into poetry.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Visualization, Spatial Strategy</li>
+                <li><span class="meta-label">Year:</span> 2024</li>
+                <li><span class="meta-label">Area:</span> 2,400 m²</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card glassmorphic" role="listitem" data-project="kyoto" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Residential</span>
+                <h3 class="project-name">Kyoto Machiya Restoration</h3>
+                <p class="project-location">Gion, Kyoto</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">Centuries-old timber townhouse reimagined with brass interventions that honor wabi-sabi while introducing contemporary luxury.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Spatial Design, Visualization</li>
+                <li><span class="meta-label">Year:</span> 2023</li>
+                <li><span class="meta-label">Area:</span> 380 m²</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card glassmorphic" role="listitem" data-project="dubai" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Commercial</span>
+                <h3 class="project-name">DIFC Gallery Tower</h3>
+                <p class="project-location">Dubai, UAE</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">Vertical gallery tower clad in dichroic glass and brass fins, transforming desert light into a kinetic facade throughout the day.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Visualization, Facade Strategy</li>
+                <li><span class="meta-label">Year:</span> 2024</li>
+                <li><span class="meta-label">Area:</span> 18,500 m²</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card glassmorphic" role="listitem" data-project="copenhagen" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Public Realm</span>
+                <h3 class="project-name">Nordhavn Waterfront Plaza</h3>
+                <p class="project-location">Copenhagen, Denmark</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">Industrial harbor transformed into a sequence of concrete rooms framed by brass thresholds, choreographing wind and water.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Spatial Design, Masterplan</li>
+                <li><span class="meta-label">Year:</span> 2023</li>
+                <li><span class="meta-label">Area:</span> 12,000 m²</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card glassmorphic" role="listitem" data-project="mexico" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Hospitality</span>
+                <h3 class="project-name">Oaxaca Clay Resort</h3>
+                <p class="project-location">Oaxaca, Mexico</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">Low-slung villas of rammed earth and volcanic stone, where brass lanterns trace ancient pathways through agave fields.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Visualization, Brand Identity</li>
+                <li><span class="meta-label">Year:</span> 2022</li>
+                <li><span class="meta-label">Area:</span> 8,200 m²</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card glassmorphic" role="listitem" data-project="seoul" data-sound="hover">
+            <div class="project-visual" aria-hidden="true">
+              <div class="project-3d" data-tilt></div>
+              <div class="project-overlay">
+                <span class="project-category">Cultural</span>
+                <h3 class="project-name">Seoul Hanok Library</h3>
+                <p class="project-location">Seoul, South Korea</p>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-excerpt">Contemporary library inserted within a Joseon-era courtyard house, where brass bookshelves become structural ribs of light.</p>
+              <ul class="project-meta">
+                <li><span class="meta-label">Scope:</span> Spatial Design, Visualization</li>
+                <li><span class="meta-label">Year:</span> 2024</li>
+                <li><span class="meta-label">Area:</span> 1,650 m²</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" aria-hidden="true">Spatial Design Services</p>
+          <h2 id="services-title" class="section-title">Disciplines that shape <span class="highlight">built experience</span></h2>
+          <p class="section-description">Our practice operates at the intersection of visualization, spatial strategy, and material intelligence. Each service can be engaged independently or as part of an integrated design process.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card glassmorphic" data-sound="hover">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                <path d="M12 7v5l3 3"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Architectural Visualization</h3>
+            <p class="service-description">Photorealistic and artistic renderings that communicate design intent with emotional resonance. Still imagery, animation, and real-time interactive experiences for competitions, marketing, and design review.</p>
+            <ul class="service-features">
+              <li>Competition & Presentation Imagery</li>
+              <li>Marketing & Sales Visualization</li>
+              <li>Real-time Interactive Walkthroughs</li>
+              <li>Cinematic Animation & Flythroughs</li>
+            </ul>
+          </article>
+
+          <article class="service-card glassmorphic" data-sound="hover">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M9 21V9"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Spatial Design Strategy</h3>
+            <p class="service-description">Holistic spatial planning that choreographs movement, light, and material. From concept development to detailed spatial choreography for cultural, commercial, and residential projects.</p>
+            <ul class="service-features">
+              <li>Conceptual Spatial Frameworks</li>
+              <li>Circulation & Wayfinding Strategy</li>
+              <li>Material & Lighting Palettes</li>
+              <li>Brand-Spatial Integration</li>
+            </ul>
+          </article>
+
+          <article class="service-card glassmorphic" data-sound="hover">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                <path d="M12 22V12M22 8.5L12 15.5L2 8.5"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Material & Light Consulting</h3>
+            <p class="service-description">Specialized expertise in material specification and lighting design. We curate palettes of concrete, brass, stone, timber, and glass that respond to site, climate, and cultural context.</p>
+            <ul class="service-features">
+              <li>Bespoke Material Palettes</li>
+              <li>Daylight & Artificial Light Studies</li>
+              <li>Facade & Surface Strategy</li>
+              <li>Prototype & Mock-up Development</li>
+            </ul>
+          </article>
+
+          <article class="service-card glassmorphic" data-sound="hover">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10
